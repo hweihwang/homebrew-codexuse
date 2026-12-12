@@ -1,21 +1,21 @@
 # CodexUse for Homebrew
 
-Install [CodexUse](https://codexuse.com) on an Apple Silicon Mac:
+Install [CodexUse](https://codexuse.com) (free) on an Apple Silicon Mac:
 
 ```bash
 brew install --cask hweihwang/codexuse/codexuse
 ```
 
-Update it with Homebrew, which replaces the in-app updater for this install:
+Update it with Homebrew:
 
 ```bash
 brew upgrade --cask codexuse
 ```
 
-CodexUse keeps every Codex account in its own Codex home and its own Codex window. It shows each account's headroom before a limit stops you, and Auto-roll moves new work to the next account. Every feature is free to try for 7 days, then a one-time Pro license keeps them.
+CodexUse 8.1 gives you one Mac Desk for Codex: a decision-first board with Captain docked beside it, live Codex worker Sessions in isolated git worktrees, and a local Account Pool for the ChatGPT accounts you own (Stay until limit, Most headroom, or Priority order).
 
-The cask needs macOS 13 or newer on Apple Silicon. For Windows and Linux packages, use the [latest release](https://github.com/hweihwang/codexuse-desktop-releases/releases/latest). The CLI installs on every platform with `npm install -g codexuse-cli`.
+Requires macOS 13 or later on Apple Silicon. Install the built-in `codexuse` CLI from **Settings (⌘,) → General**.
 
-`brew uninstall --zap --cask codexuse` also removes the app's settings, saved accounts, and logs from this Mac.
+`brew uninstall --zap --cask codexuse` also removes the app's settings, Desk state, saved pool accounts, and logs from this Mac.
 
 [Website](https://codexuse.com) · [Docs](https://codexuse.com/docs/) · [Issues](https://github.com/hweihwang/codexuse-desktop-releases/issues) · Independent, not affiliated with OpenAI.
