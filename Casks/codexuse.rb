@@ -1,6 +1,6 @@
 cask "codexuse" do
-  version "8.1.1"
-  sha256 "25b0eb7982b716e427d4406dd2e1972e70796d798416edcd995f4f821d5ec8d8"
+  version "8.1.2"
+  sha256 "f0a5348790de37cceee7936e6d569fffc7c47164676e1fcc5a65819698ca7b95"
 
   url "https://github.com/hweihwang/codexuse-desktop-releases/releases/download/v#{version}/stable-macos-arm64-CodexUse.dmg"
   name "CodexUse"
