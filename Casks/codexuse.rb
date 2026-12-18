@@ -1,10 +1,10 @@
 cask "codexuse" do
-  version "8.2.2"
-  sha256 "0a84fc69a0f9061d7e20264501bdcf2fd45a908a8ff3bc9ddaa7af2848278db8"
+  version "8.3.0"
+  sha256 "89a6cae13af69386adf5358d5bceeac3ab2070050cc9b20e6ffdb6b37380d1b8"
 
   url "https://github.com/hweihwang/codexuse-desktop-releases/releases/download/v#{version}/stable-macos-arm64-CodexUse.dmg"
   name "CodexUse"
-  desc "Mac desk and ChatGPT account pool for the Codex coding agent"
+  desc "Personal Codex software factory and ChatGPT account pool for Mac"
   homepage "https://codexuse.com/"
 
   depends_on arch: :arm64
